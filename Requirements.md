@@ -2,6 +2,8 @@
 
 A Very rough draft, might evolve as we proceed.
 
+The Agent can be interacted with either using the CLI or the API server. The core engine will stay the same.
+
 ## Phase 1
 - Simple CLI Chat
     - New Conversation
